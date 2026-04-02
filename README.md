@@ -1,4 +1,6 @@
 # Grocery Budget Tracker
+<img width="800" height="500" alt="Screenshot 2026-04-03 at 1 05 12 AM" src="https://github.com/user-attachments/assets/e013fde1-efc7-4275-bf0c-4c4253910c20" />
+<img width="800" height="500" alt="Screenshot 2026-04-03 at 1 05 29 AM" src="https://github.com/user-attachments/assets/66164cc8-42ac-47f4-81e5-0657b2e0cb7c" />
 
 A responsive grocery planning app built with React, TypeScript, and Vite. It works offline with `localStorage`, supports multiple grocery lists with individual budgets, and includes a barcode scanner flow with manual price entry.
 
