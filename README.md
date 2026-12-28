@@ -252,3 +252,7 @@ The app uses `localStorage`. If old sample data remains, clear the site storage 
 This project is licensed under the MIT License.
 
 See [LICENSE](/Applications/XAMPP/xamppfiles/htdocs/GithubProject/GroceryBudgetTracker/LICENSE).
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)

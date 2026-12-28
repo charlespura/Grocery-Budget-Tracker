@@ -55,6 +55,19 @@ button {
   margin: 0 auto;
 }
 
+.site-credit {
+  grid-column: 1 / -1;
+  order: 3; /* stays last on phones, where the panels swap places */
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+.site-credit a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
 .sidebar,
 .main-content {
   display: flex;
